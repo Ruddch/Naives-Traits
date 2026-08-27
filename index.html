@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Naives Traits</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <div>
+          <p class="kicker">Mannay · Verse</p>
+          <h1>Naives Traits</h1>
+          <p class="sub">
+            Трейты и <code>tier</code> считаются из генератора по hash, без сайта.
+            <a href="https://verse.works/series/naives-by-mannay" target="_blank" rel="noreferrer">серия</a>
+          </p>
+        </div>
+        <div class="top-actions">
+          <span id="enginePill" class="pill dim">engine idle</span>
+        </div>
+      </header>
+
+      <section class="panel">
+        <label for="hashIn">Hash, 0x-hash, payload или URL</label>
+        <textarea
+          id="hashIn"
+          spellcheck="false"
+          rows="3"
+          placeholder="c7d0ced933442ad8a43312c94db0cd2d153e36698127ba093d055c0ff89b1b53"
+        ></textarea>
+        <div class="row wrap-btns">
+          <button type="button" id="checkBtn" class="btn solid">Проверить</button>
+          <button type="button" id="clearBtn" class="btn">Очистить</button>
+          <label class="check">
+            <input type="checkbox" id="previewOn" checked />
+            превью
+          </label>
+          <span class="muted" id="hint">Несколько hash — с новой строки.</span>
+        </div>
+      </section>
+
+      <section id="results" class="results">
+        <div class="empty">Вставь hash и нажми Проверить</div>
+      </section>
+
+      <section class="panel log-wrap">
+        <h2>Log</h2>
+        <div id="log" class="log"></div>
+      </section>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
